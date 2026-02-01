@@ -6,6 +6,7 @@ import * as path from "path";
 const app = express();
 const port = 4004;
 const __dirname = path.resolve();
+app.use(express.static("public"));
 
 app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "views/index.html"));
